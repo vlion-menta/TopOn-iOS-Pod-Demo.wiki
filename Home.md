@@ -10,3 +10,12 @@ Welcome to the TopOn-iOS-Pod-Demo wiki!
 
 ## 添加自定义广告平台的广告源
 您可以在TopOn后台的聚合管理和广告平台页面添加自定义广告平台的广告源。
+1. 在添加自定义广告平台的广告源时，需要填写该广告源的参数。
+2. 广告源的参数将通过TopOn SDK传递给自定义广告平台的Adapter使用。
+3. 建议参数中包含自定义广告平台 SDK需要的全部参数，如App ID、Unit ID等。
+4. 广告源的参数必须符合json格式
+5. 自定义广告平台的广告源暂不支持自动价格 
+*重要说明* 广告源参数采用JSON strings类型下发给Adapter。为防止XSS攻击，会将JSON strings中的特殊字符转义后输出，如:“<”、”>” 以及 “&”会被转义为 “\u003c”、”\u003e” 和 “\u0026”，建议开发者在实现Adapter代码时将转义字符进行还原。
+![image](https://github.com/vlion-menta/TopOn-iOS-Pod-Demo/assets/14258352/65184318-8694-4c60-b07f-be50d5b6fcc1)
+
+## Menta 参数
