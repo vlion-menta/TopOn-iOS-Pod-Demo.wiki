@@ -21,37 +21,37 @@ Welcome to the TopOn-iOS-Pod-Demo wiki!
 ## 3. Menta 参数
 json内容为测试参数，上线请及时替换为正确的value值。
 ### 1. Banner
-类名：
-AnyThinkMentaBannerAdapter
-测试参数：
+类名：  
+AnyThinkMentaBannerAdapter  
+测试参数：  
 ```
 {"width":"300","height":"150","appKey":"11c1a2fda74fc3243fc935368aae3e5d","slotID":"P0406","appid":"A0049"}
 ```
 ### 2. Interstitial
-类名：
-AnyThinkMentaInterstitialAdapter
-测试参数：
+类名：  
+AnyThinkMentaInterstitialAdapter  
+测试参数：  
 ```
 {"slotID":"P0290","appid":"A0049","width":"300","height":"150","appKey":"11c1a2fda74fc3243fc935368aae3e5d"}
 ```
 ### 3. Native
-类名：
-AnyThinkMentaNativeAdapter
-测试参数：
+类名：    
+AnyThinkMentaNativeAdapter    
+测试参数：  
 根据isExpressAd区分是模版渲染还是自渲染
 ```
 {"isExpressAd":"1","appid":"A0049","appKey":"11c1a2fda74fc3243fc935368aae3e5d","slotID":"P0299"}
 ```
 ### 4. RewardedVideo
-类名：
-AnyThinkMentaRewardedVideoAdapter
+类名：  
+AnyThinkMentaRewardedVideoAdapter   
 测试参数：
 ```
 {"appKey":"11c1a2fda74fc3243fc935368aae3e5d","slotID":"P0147","appid":"A0049"}
 ```
 ### 5. Splash
-类名：
-AnyThinkMentaSplashAdapter
+类名：  
+AnyThinkMentaSplashAdapter  
 测试参数：
 ```
 {"appid":"A0049","appKey":"11c1a2fda74fc3243fc935368aae3e5d","slotID":"P0498"}
