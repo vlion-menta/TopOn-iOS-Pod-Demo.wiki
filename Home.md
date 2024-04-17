@@ -18,7 +18,11 @@ Welcome to the TopOn-iOS-Pod-Demo wiki!
 *重要说明* 广告源参数采用JSON strings类型下发给Adapter。为防止XSS攻击，会将JSON strings中的特殊字符转义后输出，如:“<”、”>” 以及 “&”会被转义为 “\u003c”、”\u003e” 和 “\u0026”，建议开发者在实现Adapter代码时将转义字符进行还原。
 ![image](https://github.com/vlion-menta/TopOn-iOS-Pod-Demo/assets/14258352/65184318-8694-4c60-b07f-be50d5b6fcc1)
 
-## 3. Menta 参数
+## 3. 在项目中导入 AnyThinkMentaCustomAdapter
+```
+pod 'AnyThinkMentaCustomAdapter',  '5.20.15'
+```
+## 4. Menta 参数
 json内容为测试参数，上线请及时替换为正确的value值。
 ### 1. Banner
 类名：  
